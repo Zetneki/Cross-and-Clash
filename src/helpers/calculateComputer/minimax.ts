@@ -57,7 +57,7 @@ export function minimax(
       bestScore = Math.max(bestScore, score);
       alpha = Math.max(alpha, bestScore);
 
-      // if alpha is greater than beta, the game is over
+      // if alpha is greater than beta, stop searching
 
       if (beta <= alpha) break;
     }
@@ -90,7 +90,7 @@ export function minimax(
       bestScore = Math.min(bestScore, score);
       beta = Math.min(beta, bestScore);
 
-      // if alpha is greater than beta, the game is over
+      // if alpha is greater than beta, stop searching
 
       if (beta <= alpha) break;
     }
